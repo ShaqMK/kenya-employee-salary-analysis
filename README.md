@@ -6,7 +6,7 @@
 
 A people-analytics project answering a CEO's payroll questions for **Savanna Tech Group**, a Nairobi company with 420 staff across eight departments. Using SQL only, I profile the payroll, rank the top earners, compare individuals with group averages and test every department's salary bill against its budget.
 
-> **Project source:** [DSEAfrica Data Lab: Kenya Employee Salary Analysis](https://www.dataeast.africa/projects/kenya-employee-salaries). The scenario and dataset are provided by DSEAfrica for training. The queries and the analysis in this repository are my own work.
+> **Project source:** [DSEAfrica Data Lab: Kenya Employee Salary Analysis](https://www.dataeast.africa/projects/kenya-employee-salaries). The scenario and dataset are provided by DSEAfrica. The queries and the analysis in this repository are my own work.
 
 ---
 
