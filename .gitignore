@@ -1,0 +1,11 @@
+# Local data and database files
+data/*.csv
+*.duckdb
+*.duckdb.wal
+*.db
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
